@@ -42,7 +42,7 @@ spec:
             #     secretKeyRef:
             #       name: configs
             #       key: VICE_DOMAIN
-            - name: APP_EXPOSER_URL
+            - name: VICE_DOMAIN
               value: vice.cyverse.at
             - name: APP_EXPOSER_URL
               value: http://app-exposer
