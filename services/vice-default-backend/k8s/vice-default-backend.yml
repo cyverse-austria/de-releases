@@ -37,11 +37,13 @@ spec:
           # LOOKUP_TIMEOUT and LOOKUP_CACHE_TTL are optional (see main.go
           # defaultLookup* constants).
           env:
-            - name: VICE_DOMAIN
-              valueFrom:
-                secretKeyRef:
-                  name: configs
-                  key: VICE_BASE_DOMAIN
+            # - name: VICE_DOMAIN
+            #   valueFrom:
+            #     secretKeyRef:
+            #       name: configs
+            #       key: VICE_DOMAIN
+            - name: APP_EXPOSER_URL
+              value: vice.cyverse.at
             - name: APP_EXPOSER_URL
               value: http://app-exposer
           resources:
